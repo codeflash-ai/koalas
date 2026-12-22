@@ -19,7 +19,7 @@ numpydoc>=1.1.0
 pypandoc
 ipython
 pydata-sphinx-theme
-docutils==0.16
+docutils==0.23.1
 
 # Linter
 mypy
